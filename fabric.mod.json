@@ -1,0 +1,13 @@
+{
+    "schemaVersion": 1,
+    "authors": [
+        "Maeson"
+    ],
+    "environment": "*",
+    "id": "hero_agents",
+    "version": "1.0.0",
+    "name": "hero agents",
+    "description": "CaptainBlackout",
+    "icon": "logo.png",
+    "license": "All rights reserved"
+}

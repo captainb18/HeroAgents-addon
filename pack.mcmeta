@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "hero_agents",
+        "pack_format": 15,
+        "description": "CaptainBlackout",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
